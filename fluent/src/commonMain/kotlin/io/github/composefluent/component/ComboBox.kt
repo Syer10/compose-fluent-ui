@@ -94,7 +94,7 @@ fun ComboBox(
             Spacer(Modifier.height(8.dp))
         }
         DropDownButton(
-            modifier = Modifier.defaultMinSize(128.dp).onSizeChanged { size = it },
+            modifier = Modifier.fillMaxWidth().defaultMinSize(128.dp).onSizeChanged { size = it },
             onClick = { open = true },
             disabled = disabled,
             contentArrangement = Arrangement.SpaceBetween
