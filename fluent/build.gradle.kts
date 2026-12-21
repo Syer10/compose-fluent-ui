@@ -57,6 +57,7 @@ kotlin {
             implementation(compose.uiUtil)
             implementation(libs.kotlinx.datetime)
             implementation(libs.haze)
+            implementation(libs.haze.blur)
         }
         commonTest.dependencies {
             implementation(kotlin("test"))

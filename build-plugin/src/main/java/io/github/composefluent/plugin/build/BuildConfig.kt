@@ -52,9 +52,10 @@ object BuildConfig {
         internal set
 
     object Android {
-        // 36 is a floor, not a preference: androidx.navigationevent (pulled in transitively by
-        // activity-compose 1.13.0) refuses to be consumed by a project compiling against less.
-        const val compileSdkVersion = 36
+        // 37 is a floor, not a preference: haze-blur-android 2.3.0 and androidx.navigationevent
+        // (pulled in transitively by activity-compose 1.13.0) refuse to be consumed by a
+        // project compiling against less.
+        const val compileSdkVersion = 37
 
         const val minSdkVersion = 24
     }
