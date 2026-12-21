@@ -11,7 +11,9 @@ kotlinx-datetime = "0.8.0"
 buildKonfig = "0.22.0"
 mavenPublish = "0.37.0"
 hot-reload = "1.1.1"
-nucleus = "2.2.0"
+nucleus = "3.0.9"
+# tao has no stable 3.x; the dev build tracks Compose 1.13.0-rc01.
+nucleus-tao = "3.0.0-dev-202611222143"
 # Keep in lockstep with Kotlin (see skydoves/compose-stability-analyzer Kotlin mapping).
 stability-analyzer = "0.12.0"
 
@@ -30,7 +32,7 @@ android-tools-common = { module = "com.android.tools:common", version.ref = "and
 android-tools-sdk-common = { module = "com.android.tools:sdk-common", version.ref = "androidBuildTools" }
 highlights = { module = "dev.snipme:highlights", version.ref = "highlights" }
 nucleus-application = { module = "dev.nucleusframework:nucleus.nucleus-application", version.ref = "nucleus" }
-nucleus-window-tao = { module = "dev.nucleusframework:nucleus.decorated-window-tao", version.ref = "nucleus" }
+nucleus-window-tao = { module = "dev.nucleusframework:nucleus.decorated-window-tao", version.ref = "nucleus-tao" }
 nucleus-core-runtime = { module = "dev.nucleusframework:nucleus.core-runtime", version.ref = "nucleus" }
 nucleus-graalvm-runtime = { module = "dev.nucleusframework:nucleus.graalvm-runtime", version.ref = "nucleus" }
 nucleus-darkmode-detector = { module = "dev.nucleusframework:nucleus.darkmode-detector", version.ref = "nucleus" }
