@@ -1,0 +1,14 @@
+jdk:
+  - openjdk17
+
+before_install:
+  # The library modules configure the Android plugin (compileSdk 36); make sure
+  # the platform and build tools are present before Gradle runs.
+  - yes | sdkmanager --licenses > /dev/null 2>&1 || true
+  - sdkmanager "platforms;android-36" "build-tools;36.0.0" > /dev/null 2>&1 || true
+
+install:
+  # Only the desktop publications the launcher consumes, plus the KMP root
+  # metadata the leaf publications redirect to. Apple/JS/Wasm/Android targets
+  # are configured but not built here.
+  - ./gradlew :fluent:publishDesktopPublicationToMavenLocal :fluent:publishKotlinMultiplatformPublicationToMavenLocal :fluent-icons-core:publishDesktopPublicationToMavenLocal :fluent-icons-core:publishKotlinMultiplatformPublicationToMavenLocal :decorated-window-fluent:publishToMavenLocal -x test --stacktrace
